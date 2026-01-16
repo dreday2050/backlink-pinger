@@ -1,0 +1,53 @@
+{
+  "name": "backlink-pinger",
+  "version": "1.0.0",
+  "description": "Drip ping backlinks to search engines for faster indexing. Uses IndexNow protocol + traditional ping services.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "backlink-pinger": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "pulse": "node dist/index.js pulse",
+    "status": "node dist/index.js status",
+    "add": "node dist/index.js add",
+    "setup": "node dist/index.js setup"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndreiMellas/backlink-pinger.git"
+  },
+  "keywords": [
+    "seo",
+    "backlinks",
+    "indexing",
+    "ping",
+    "indexnow",
+    "google",
+    "bing",
+    "search-engine",
+    "domain-authority",
+    "link-building"
+  ],
+  "author": "Andrei Mellas <andrei@thepeptidelist.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AndreiMellas/backlink-pinger/issues"
+  },
+  "homepage": "https://github.com/AndreiMellas/backlink-pinger#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

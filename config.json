@@ -1,0 +1,24 @@
+{
+  "drip": {
+    "urlsPerDay": 10,
+    "delayBetweenPingsMs": 2000
+  },
+  "indexNow": {
+    "enabled": true,
+    "key": null,
+    "host": "yourdomain.com"
+  },
+  "pingServices": {
+    "enabled": true,
+    "services": [
+      "http://ping.pubsub.com/ping",
+      "http://rpc.pingomatic.com/",
+      "http://ping.feedburner.com",
+      "http://www.pingmyblog.com/ping"
+    ]
+  },
+  "tracking": {
+    "dataFile": "./data/history.json",
+    "urlsFile": "./data/urls.txt"
+  }
+}
